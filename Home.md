@@ -9,3 +9,7 @@ Ik heb de website van Andersson Bell gebruikt. Dat is een Zuid-Koreaans designer
 Maar daar was de Lighthouse Accassibility test het niet helemaal mee eens
 
 ![lighthouse testresultaat](https://i.imgur.com/lRQCvbN.png)
+
+Het allereerste wat ik uit de test zag was dat de foto's geen alts bevatten. Dus voor iemand die blind is betekend het dat diegene geen idee heeft wat er op het plaatje te zien valt. Ook zijn sommige <li>'s niet in een parent gezet. Dus zijn ze bijvoorbeeld niet in een <ul> gezet maar gewoon los. Ik moet ook wel eerlijk zeggen dat sommige dingen die er staan nog een beetje onduidelijk voor me zijn.
+
+Als je door de website heen wilt tabben kan dat opzich zonder probleem alleen wanneer je op het kruisje wilt klikken om het uitklapbare menu weer in te klappen, dan staat de tab niet op het kruisje, wat wel vrij verwarrend is en kan zijn.
