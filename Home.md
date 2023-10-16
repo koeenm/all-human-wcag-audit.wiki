@@ -19,6 +19,8 @@ Als je door de website heen wilt tabben kan dat opzich zonder probleem, alleen w
 
 Wat ik wel weer heel goed vond en wat ik niet had verwacht van te voren was dat wanneer je tabt dan verschijnt er een knop met daarop 'skip to content'. Dan tab je gelijk door naar de content, en dan sla je de zoekbalk, de persoonlijke gegevens tab en het winkelmandje allemaal over. Wat weer tijd kan schelen als je gewoon naar de content van de site wilt kijken.
 
+![skip to content tab](https://i.imgur.com/CREcL79.png)
+
 Maar het tabben door bijvoorbeeld de jeans sectie gaat niet heel spoedig. Zoals in de foto te zien is valt de foto telkens maar voor de helft ongeveer te zien. Wat niet echt cruciaal is wanneer je kleding wilt bekijken.
 
 ![jeans tab](https://i.imgur.com/dWT8UGE.png)
