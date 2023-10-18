@@ -32,7 +32,14 @@ Maar het tabben door bijvoorbeeld de jeans sectie gaat niet heel spoedig. Zoals 
 
 Ook valt er bij de collecties niet te tabben. Er zijn daar heel veel foto's te zien van kleding uit de desbetreffende collectie, maar wanneer je er door heen wilt tabben scrol je gelijk door naar de footer, die helemaal onderaan staat. Waardoor je niks van de content te zien krijgt.
 
+### Kleur en contrast test
 
+Over het algemeen zijn de kleurcontrasten wel goed naar mijn mening, het enige wat een echt aandachtspuntje heeft is de titel linksboven.
 
+![kleurcontrast titel linksboven](https://i.imgur.com/6mxKw0f.png)
+
+Daarentegen zijn de kleurcontrasten van het uitklapbare menu en de iconen van bijvoorbeeld de zoekbalk en de winkelmand wel erg goed:
+
+![kleurcontrast uitklapbaar menu](https://i.imgur.com/85Ctm9w.png) ![kleurcontrast zoekoptie](https://i.imgur.com/VhusYhf.png)
 
 
