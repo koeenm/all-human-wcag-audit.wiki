@@ -40,6 +40,6 @@ Over het algemeen zijn de kleurcontrasten wel goed naar mijn mening, het enige w
 
 Daarentegen zijn de kleurcontrasten van het uitklapbare menu en de iconen van bijvoorbeeld de zoekbalk en de winkelmand wel erg goed:
 
-![kleurcontrast uitklapbaar menu](https://i.imgur.com/85Ctm9w.png | width=300) ![kleurcontrast zoekoptie](https://i.imgur.com/VhusYhf.png)
+![kleurcontrast uitklapbaar menu](https://i.imgur.com/85Ctm9w.png) ![kleurcontrast zoekoptie](https://i.imgur.com/VhusYhf.png)
 
 
