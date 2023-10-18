@@ -2,7 +2,7 @@ Welcome to the all-human-wcag-audit wiki!
 
 ## Introductie
 
-Ik heb een Lighthouse Accessibility test gedaan op de website van een van mijn favoriete kledingsmerken gedaan en hier zijn de resultaten.
+Ik heb een Lighthouse Accessibility test gedaan op de website van een van mijn favoriete kledingsmerken en hier zijn de resultaten.
 
 ![andersson bell website](https://i.imgur.com/Gt5SDtu.png)
 
