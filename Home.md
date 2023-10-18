@@ -38,6 +38,10 @@ Over het algemeen zijn de kleurcontrasten wel goed naar mijn mening, het enige w
 
 ![kleurcontrast titel linksboven](https://i.imgur.com/6mxKw0f.png)
 
+Daarbij als je naar beneden scrolled, dan gaat de titel mee naar beneden, dus dat betekend dat de titel voor verschillende kleuren achtergrond komt. Dit zorgt er uiteindelijk voor de rode tekst van de titel voor een bruin-rode kleur komt te staan waardoor de kleurcontrast 1:1 is. Ook heb ik met een tweede jaars student gekeken naar hoe dit zo erg zou kunnen zijn en hij heeft me toen geleerd over HSL. Dat staat voor hue, saturation en lightness. Toen hebben we gezien dat de lightness van beide kleuren bijna helemaal overeenkomen. Dat zorgt dus heel erg voor een conflict:
+
+![kleurcontrast titel hsl](https://i.imgur.com/Kvow3oF.png)
+
 Daarentegen zijn de kleurcontrasten van het uitklapbare menu en de iconen van bijvoorbeeld de zoekbalk en de winkelmand wel erg goed:
 
 ![kleurcontrast uitklapbaar menu](https://i.imgur.com/85Ctm9w.png) ![kleurcontrast zoekoptie](https://i.imgur.com/VhusYhf.png)
