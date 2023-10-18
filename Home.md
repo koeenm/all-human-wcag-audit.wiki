@@ -1,6 +1,6 @@
 Welcome to the all-human-wcag-audit wiki!
 
-### Introductie
+## Introductie
 
 Ik heb een Lighthouse Accessibility test gedaan op de website van een van mijn favoriete kledingsmerken gedaan en hier zijn de resultaten.
 
@@ -10,13 +10,13 @@ Ik heb de website van [Andersson Bell](https://adsb.co.kr/) gebruikt. Dat is een
 
 Maar daar was de Lighthouse Accassibility test het niet helemaal mee eens
 
-### Lighthouse testresultaat
+## Lighthouse testresultaat
 
 ![lighthouse testresultaat](https://i.imgur.com/iZs9L5W.png)
 
 Het allereerste wat ik uit de test zag was dat de foto's geen alts bevatten. Dus voor iemand die blind is betekend het dat diegene geen idee heeft wat er op het plaatje te zien valt. Ook zijn sommige li's niet in een parent gezet. Dus zijn ze bijvoorbeeld niet in een ul gezet maar gewoon los. Ik moet ook wel eerlijk zeggen dat sommige dingen die er staan nog een beetje onduidelijk voor me zijn.
 
-### Test met de hand
+## Test met de hand
 
 Als je door de website heen wilt tabben kan dat opzich zonder probleem, alleen wanneer je op het kruisje wilt klikken om het uitklapbare menu weer in te klappen, dan staat de tab niet op het kruisje, wat wel vrij verwarrend is en kan zijn.
 
@@ -32,7 +32,7 @@ Maar het tabben door bijvoorbeeld de jeans sectie gaat niet heel spoedig. Zoals 
 
 Ook valt er bij de collecties niet te tabben. Er zijn daar heel veel foto's te zien van kleding uit de desbetreffende collectie, maar wanneer je er door heen wilt tabben scrol je gelijk door naar de footer, die helemaal onderaan staat. Waardoor je niks van de content te zien krijgt.
 
-### Kleur en contrast test
+## Kleur en contrast test
 
 Over het algemeen zijn de kleurcontrasten wel goed naar mijn mening, het enige wat een echt aandachtspuntje heeft is de titel linksboven.
 
@@ -40,6 +40,6 @@ Over het algemeen zijn de kleurcontrasten wel goed naar mijn mening, het enige w
 
 Daarentegen zijn de kleurcontrasten van het uitklapbare menu en de iconen van bijvoorbeeld de zoekbalk en de winkelmand wel erg goed:
 
-![kleurcontrast uitklapbaar menu](https://i.imgur.com/85Ctm9w.png) ![kleurcontrast zoekoptie](https://i.imgur.com/VhusYhf.png)
+![kleurcontrast uitklapbaar menu](https://i.imgur.com/85Ctm9w.png | width=300) ![kleurcontrast zoekoptie](https://i.imgur.com/VhusYhf.png)
 
 
