@@ -32,6 +32,11 @@ Maar het tabben door bijvoorbeeld de jeans sectie gaat niet heel spoedig. Zoals 
 
 Ook valt er bij de collecties niet te tabben. Er zijn daar heel veel foto's te zien van kleding uit de desbetreffende collectie, maar wanneer je er door heen wilt tabben scrol je gelijk door naar de footer, die helemaal onderaan staat. Waardoor je niks van de content te zien krijgt.
 
+
+
+Ook heb ik een screenreader test gedaan. Ik had NVDA gedownload maar opeens ging hij alles voorlezen wat ik ook maar deed op mijn laptop dat is wel vrij irritant. De website opzich is de website te navigeren met een screen reader. Maar wat wel heel irritant is is het feit dat hij wanneer je bij bijvoorbeeld jeans aan het kijken bent, hij gaat voorlezen wat er op het plaatje te zien valt, en dan is de tekst die onder het plaatje staat precies hetzelfde als wat hij zojuist had voorgelezen. dus hoor je alles twee keer.
+Deze test heeft me wel geleerd dat ik heel blij ben dat ik niet blind ben.
+
 ## Kleur en contrast test
 
 Over het algemeen zijn de kleurcontrasten wel goed naar mijn mening, het enige wat een echt aandachtspuntje heeft is de titel linksboven.
