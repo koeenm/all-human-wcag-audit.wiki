@@ -51,6 +51,6 @@ Daarentegen zijn de kleurcontrasten van het uitklapbare menu en de iconen van bi
 
 ![kleurcontrast uitklapbaar menu](https://i.imgur.com/85Ctm9w.png) ![kleurcontrast zoekoptie](https://i.imgur.com/VhusYhf.png)
 
-### Feedback
+#### Feedback
 
 Joost: De kleurcontrast en screenreader waren goed gedocumenteerd, maar leg ook goed uit hoe je in code de problemen kan oplossen. Van zowel de Lighthouse test als de keyboard test. Ook moet ik een beetje vertellen over wat Lighthouse precies is voor als een lezer nieuw is met Lighthouse.
